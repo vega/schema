@@ -1,0 +1,11 @@
+name: Check symlinks
+on:
+  pull_request:
+  push:
+    branches: [master]
+jobs:
+  symlinks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/check-symlinks.sh
